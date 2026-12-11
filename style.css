@@ -1,0 +1,432 @@
+/* variables globales */
+:root {
+    /* colores */
+    --color-fondo: #f0f0f0;
+    --color-texto: #222;
+    --color-principal: #b22222;
+    --color-oscuro: #222;
+    --color-blanco: white;
+    --color-gris-claro: #eeeeee;
+    --color-gris-texto: #444;
+    --color-borde: #999;
+    --color-hover: rgb(0, 255, 51);
+
+    /* tipografía */
+    --fuente: Arial, sans-serif;
+    --tam-h1: 35px;
+
+    /* formas */
+    --radio-grande: 10px;
+    --radio-pequeno: 8px;
+
+    /* curva de aceleracion de las animaciones */
+    --suave: cubic-bezier(0.22, 0.9, 0.3, 1);
+}
+
+/* fondo y letras */
+body {
+    background-color: var(--color-fondo);
+    font-family: var(--fuente);
+    margin: 0;
+    color: var(--color-texto);
+}
+
+/* header */
+body > header {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 25px;
+}
+
+/* H1 */
+h1 {
+    font-size: var(--tam-h1);
+    text-transform: uppercase;
+}
+
+/* navegacion */
+nav {
+    padding: 15px;
+}
+
+nav a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: var(--color-hover);
+}
+
+/* contenido principal */
+main {
+    width: 85%;
+    margin: 25px auto;
+}
+
+section {
+    background-color: var(--color-blanco);
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: var(--radio-grande);
+}
+
+section h2 {
+    color: var(--color-principal);
+    border-bottom: 2px solid var(--color-principal);
+    padding-bottom: 10px;
+}
+
+/* textos de las frutas */
+article {
+    background-color: var(--color-gris-claro);
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: var(--radio-grande);
+    border-left: 5px solid var(--color-principal);
+}
+
+article h3 {
+    color: var(--color-principal);
+}
+
+article h4 {
+    color: var(--color-gris-texto);
+}
+
+/* imagenes de las frutas */
+article img {
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+    height: 225px;
+    object-fit: contain;
+    border-radius: var(--radio-grande);
+}
+
+/* lista de la clasificacion */
+li {
+    margin: 10px;
+}
+
+/* tabla */
+table {
+    width: 85%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: var(--color-blanco);
+    text-align: center;
+}
+
+th {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+    padding: 15px;
+}
+
+td {
+    border: 1px solid var(--color-borde);
+    padding: 10px;
+}
+
+td img {
+    max-width: 120px;
+    height: auto;
+    border-radius: var(--radio-pequeno);
+}
+
+tr:hover {
+    background-color: var(--color-gris-claro);
+}
+
+/* footer */
+footer {
+    background-color: var(--color-oscuro);
+    color: var(--color-blanco);
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* formulario */
+form {
+    background-color: var(--color-blanco);
+    width: 85%;
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 20px;
+    border-radius: var(--radio-grande);
+}
+
+form h2 {
+    color: var(--color-principal);
+    border-bottom: 2px solid var(--color-principal);
+    padding-bottom: 10px;
+    margin-top: 20px;
+}
+
+form h2:first-of-type {
+    margin-top: 0;
+}
+
+/* etiquetas */
+label {
+    display: block;
+    font-weight: bold;
+    color: var(--color-gris-texto);
+    margin-bottom: 5px;
+}
+
+/* campos del formulario */
+input,
+select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-pequeno);
+    background-color: var(--color-gris-claro);
+    font-family: var(--fuente);
+    font-size: 16px;
+    color: var(--color-texto);
+}
+
+/* campo seleccionado */
+input:focus,
+select:focus {
+    outline: none;
+    border-color: var(--color-principal);
+    background-color: var(--color-blanco);
+}
+
+/* validación nativa */
+input:invalid:not(:placeholder-shown) {
+    border-color: var(--color-principal);
+}
+
+input:valid:not(:placeholder-shown) {
+    border-color: var(--color-hover);
+}
+
+/* botones */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: var(--radio-pequeno);
+    font-family: var(--fuente);
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* boton enviar */
+button[type="submit"] {
+    background-color: var(--color-principal);
+    color: var(--color-blanco);
+}
+
+button[type="submit"]:hover {
+    background-color: var(--color-oscuro);
+}
+
+/* boton borrar */
+button[type="reset"] {
+    background-color: var(--color-gris-claro);
+    color: var(--color-gris-texto);
+    border: 1px solid var(--color-borde);
+}
+
+button[type="reset"]:hover {
+    background-color: var(--color-borde);
+    color: var(--color-blanco);
+}
+
+/* seccion del video (botones debajo del video) */
+.video-seccion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+/* caja del video (tamaño pequeño) */
+.video-caja {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+/* video adaptado a la caja */
+.video-pequeno {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+/* capa oscura sobre el video */
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.3);
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* controles del video */
+.controles-video {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* botones de pausa y sonido */
+.controles-video button {
+    padding: 8px 16px;
+    font-size: 1rem;
+    cursor: pointer;
+    border: 2px solid #333;
+    border-radius: 6px;
+    background: #fff;
+    color: #222;
+}
+
+.controles-video button:hover {
+    background: #eee;
+}
+
+/* foco visible para teclado */
+.controles-video button:focus-visible {
+    outline: 3px solid #2a6fdb;
+    outline-offset: 2px;
+}
+
+/* iconos svg */
+.icono {
+    display: inline-block;
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vertical-align: middle;
+    margin-right: 4px;
+}
+
+/* colores de cada icono */
+.icono-fuego    { stroke: #000000; fill: #ffb347; }
+.icono-usuario  { stroke: #2a6fdb; }
+.icono-contacto { stroke: #2e9e5b; }
+
+/* animaciones (solo transform y opacity) */
+
+/* animacion: la tarjeta aparece subiendo */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(30px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* animacion: la imagen sube y baja */
+@keyframes flotar {
+    0%, 100% { transform: translateY(0); }
+    50%      { transform: translateY(-6px); }
+}
+
+/* animacion: la fila entra desde la izquierda */
+@keyframes entrar-fila {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* animacion: el icono late */
+@keyframes latido {
+    0%, 100% { transform: scale(1); }
+    50%      { transform: scale(1.25); }
+}
+
+/* entrada de las tarjetas (backwards para que el hover funcione) */
+article {
+    animation: aparecer 0.7s var(--suave) backwards;
+    transition: transform 0.3s var(--suave);
+}
+
+/* retraso de cada tarjeta para que entren una por una */
+article:nth-of-type(1) { animation-delay: 0.1s; }
+article:nth-of-type(2) { animation-delay: 0.25s; }
+article:nth-of-type(3) { animation-delay: 0.4s; }
+article:nth-of-type(4) { animation-delay: 0.55s; }
+article:nth-of-type(5) { animation-delay: 0.7s; }
+
+/* la tarjeta se levanta al pasar el mouse */
+article:hover {
+    transform: translateY(-8px) scale(1.02);
+}
+
+/* imagenes flotando */
+article img {
+    animation: flotar 3s ease-in-out infinite;
+}
+
+/* entrada de las filas de la tabla */
+tbody tr {
+    animation: entrar-fila 0.5s ease-out backwards;
+}
+
+/* retraso de cada fila */
+tbody tr:nth-child(1) { animation-delay: 0.1s; }
+tbody tr:nth-child(2) { animation-delay: 0.2s; }
+tbody tr:nth-child(3) { animation-delay: 0.3s; }
+tbody tr:nth-child(4) { animation-delay: 0.4s; }
+tbody tr:nth-child(5) { animation-delay: 0.5s; }
+tbody tr:nth-child(6) { animation-delay: 0.6s; }
+tbody tr:nth-child(7) { animation-delay: 0.7s; }
+
+/* iconos del menu laten al pasar el mouse */
+nav a:hover .icono {
+    animation: latido 0.6s var(--suave) infinite;
+}
+
+/* efecto de los botones del video */
+.controles-video button {
+    transition: transform 0.15s ease-out, background 0.15s ease-out;
+}
+
+.controles-video button:hover  { transform: translateY(-2px); }
+.controles-video button:active { transform: scale(0.94); }
+
+/* reduccion de movimiento (apaga todas las animaciones) */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
